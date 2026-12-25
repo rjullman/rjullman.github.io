@@ -55,10 +55,11 @@ strong { font-weight: 590; color: var(--text); }
 p { margin: 0; font-size: 1.24rem; line-height: 1.58; color: var(--body); letter-spacing: -.018em; text-wrap: balance; }
 p + p { margin-top: .9em; }
 nav, a, .email, button:not([hidden]) { display: flex; align-items: center; justify-content: center; }
-nav { gap: .25rem 1.8rem; flex-wrap: wrap; margin: 1.55rem 0 0; font-weight: 540; letter-spacing: -.022em; }
+nav { position: relative; gap: .25rem 1.8rem; flex-wrap: wrap; margin: 1.55rem 0 0; font-weight: 540; letter-spacing: -.022em; }
 a { color: inherit; text-decoration: none; gap: .35em; min-height: 44px; }
 a:hover { text-decoration: underline; text-underline-offset: .22em; }
-.email { color: var(--accent); }
+.email { position: relative; color: var(--accent); }
+.email:has(#clipboard[hidden]) { display: none; }
 svg { width: .88em; height: .88em; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
 .symbols { position: absolute; width: 0; height: 0; overflow: hidden; }
 button {
@@ -67,7 +68,22 @@ button {
 }
 button svg { width: 1.05em; height: 1.05em; }
 button:hover { background: var(--hover); }
-[role=status]:not(:empty) { position: absolute; bottom: 100%; right: -1rem; border-radius: 8px; background: var(--text); color: var(--page); padding: .3rem .6rem; font-size: .84rem; white-space: nowrap; }
+#clipboard {
+  gap: .65em; width: auto; height: auto; min-height: 44px; margin: 0 -.6rem;
+  padding: .25rem .6rem; border-radius: 8px; letter-spacing: inherit;
+}
+#address { -webkit-user-select: text; user-select: text; overflow-wrap: anywhere; }
+#clipboard svg { flex: none; }
+#clipboard::before, .email [role=status]:not(:empty) {
+  position: absolute; top: calc(100% + 4px); left: 50%; transform: translateX(-50%);
+  border-radius: 8px; background: var(--text); color: var(--page); padding: .3rem .6rem;
+  font-size: .84rem; letter-spacing: normal; white-space: nowrap; pointer-events: none;
+}
+.email [role=status].pinned { position: fixed; top: max(1rem, env(safe-area-inset-top)); }
+#clipboard:focus-visible:not([data-feedback])::before { content: "Copy email"; }
+@media (hover: hover) {
+  #clipboard:hover:not([data-feedback])::before { content: "Copy email"; }
+}
 :focus-visible { outline: solid 3px var(--accent); outline-offset: 3px; border-radius: 4px; }
 @media (max-width: 740px) {
   body { padding: 4rem 0 6rem; }
@@ -78,7 +94,8 @@ button:hover { background: var(--hover); }
   nav { gap: 0 1.35rem; margin-top: 1rem; font-size: .96rem; }
 }
 @media (max-width: 548px) {
-  .email { flex-basis: 100%; }
+  .email { position: static; flex-basis: 100%; }
+  #clipboard { position: static; }
 }
 @media (prefers-color-scheme: dark) {
   :root { --page: #101116; --text: #f9f9fc; --body: #c6c7cf; --hover: #1c2032; --accent: #9eb5ff; }
