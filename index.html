@@ -1,187 +1,121 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-  <meta charset="utf-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-
-  <title>About Me</title>
-  <meta property="og:title" content="About Me" />
-  <meta name="twitter:title" content="About Me" />
-  <meta name="description" content="Who am I? What have I done?">
-  <meta property="og:description" content="Who am I? What have I done?">
-  <meta name="twitter:description" content="Who am I? What have I done?">
-  <meta name="author" content="Bobby Ullman"/>
-  <link href='http://bobbyullman.com/images/logo-favicon.ico' rel='icon' type='image/x-icon'/>
-  <meta property="og:image" content="http://bobbyullman.com/images/logo.png" />
-  <meta name="twitter:image" content="http://bobbyullman.com/images/logo.png" />
-  <meta name="twitter:card" content="summary" />
-  <meta property="og:url" content="http://bobbyullman.com/page/about/" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Bobby Ullman" />
-
-  <meta name="generator" content="Hugo 0.20.2" />
-  <link rel="canonical" href="http://bobbyullman.com/page/about/" />
-  <link rel="alternate" href="http://bobbyullman.com/index.xml" type="application/rss+xml" title="Bobby Ullman">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.7.1/katex.min.css" integrity="sha384-wITovz90syo1dJWVh32uuETPVEtGigN07tkttEqPv+uR2SE/mbQcG7ATL28aI9H0" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" />
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
-  <link rel="stylesheet" href="http://bobbyullman.com/css/main.css" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800" />
-  <link rel="stylesheet" href="http://bobbyullman.com/css/pygment_highlights.css" />
-  <link rel="stylesheet" href="http://bobbyullman.com/css/highlight.min.css" />
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Bobby Ullman — Voice at OpenAI</title>
+  <meta name="description" content="Bobby Ullman, software engineer working on voice at OpenAI and co-founder of Voicery. Previously at Apple, Facebook, and Palantir.">
+  <link rel="canonical" href="https://bobbyullman.com/">
+  <link rel="icon" href="assets/voice-icon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Bobby Ullman">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://bobbyullman.com/">
+  <meta property="og:description" content="Software engineer working on voice at OpenAI. Co-founder of Voicery.">
+  <meta property="og:image" content="https://bobbyullman.com/assets/share.png">
+  <meta property="og:image:alt" content="Bobby Ullman, voice at OpenAI">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="notes.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Bobby Ullman",
+      "url": "https://bobbyullman.com/",
+      "image": "https://bobbyullman.com/assets/bobby.webp",
+      "worksFor": {"@type": "Organization", "name": "OpenAI"},
+      "sameAs": ["https://github.com/rjullman", "https://www.linkedin.com/in/bobby-ullman-24466987/"]
+    }
+  </script>
 </head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 20 20"><path d="M4 16 16 4M5 4h11v11"/></symbol>
+    <symbol id="copy" viewBox="0 0 20 20"><rect x="7" y="7" width="10.5" height="10.5" rx="2.3"/><path d="M12.8 4.3a2 2 0 0 0-2-2H4.3a2 2 0 0 0-2 2v6.5a2 2 0 0 0 2 2"/></symbol>
+    <symbol id="close" viewBox="0 0 18 18"><path d="m4 4 10 10M14 4 4 14"/></symbol>
+  </svg>
 
-  <body>
-    <nav class="navbar navbar-default navbar-fixed-top navbar-custom">
-  <div class="container-fluid">
-    <div class="navbar-header">
-      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#main-navbar">
-        <span class="sr-only">Toggle navigation</span>
-        <span class="icon-bar"></span>
-        <span class="icon-bar"></span>
-        <span class="icon-bar"></span>
-      </button>
-      <a class="navbar-brand" href="http://bobbyullman.com/"></a>
-    </div>
-
-    <div class="collapse navbar-collapse" id="main-navbar">
-      <ul class="nav navbar-nav navbar-right">
-        
-          
-            <li>
-              <a title="About" href="/page/about">About</a>
-            </li>
-          
-        
-
-        
-
-        
-      </ul>
-    </div>
-
-    <div class="avatar-container">
-      <div class="avatar-img-border">
-        
-          <a title="Bobby Ullman" href="http://bobbyullman.com/">
-            <img class="avatar-img" src="http://bobbyullman.com/images/me.png" alt="Bobby Ullman" />
-          </a>
-        
+  <main>
+    <header>
+      <div class="art">
+        <img class="portrait" src="assets/bobby.webp" alt="" width="116" height="116">
       </div>
-    </div>
-
-  </div>
-</nav>
-
-
-
-
-    
-  
-  
-  
-
-
-
-
-  
-
-  <header class="header-section ">
-    
-    <div class="intro-header no-img">
-      
-      <div class="container">
-        <div class="row">
-          <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
-            <div class="page-heading">
-              <h1>About Me</h1>
-                
-                  
-                    <hr class="small">
-                    <span class="page-subheading">Who am I? What have I done?</span>
-                  
-                
-                
-            </div>
-          </div>
+      <h1>Bobby Ullman</h1>
+      <p>I work on <span class="phrase"><button class="aside-link" popovertarget="voice">voice at <strong>OpenAI</strong></button>,</span> making it more intelligent, responsive, and useful in everyday life. I co&#8209;founded <span class="phrase"><strong><button class="aside-link" popovertarget="voicery">Voicery</button></strong>,</span> a speech synthesis startup, and I’ve also worked at <span class="phrase"><button class="aside-link" popovertarget="apple">Apple</button>,</span> Facebook, and Palantir.</p>
+      <p>Outside of work, I enjoy spending <span class="phrase"><button class="aside-link" popovertarget="nature">time in nature</button>,</span> playing <span class="phrase"><button class="aside-link" popovertarget="games">strategy games</button>,</span> and eating tasty food. I’m&nbsp;also fairly comfortable on a <span class="phrase"><button class="aside-link" popovertarget="pogo">pogo stick</button>.</span></p>
+      <nav aria-label="Contact and profiles">
+        <div class="email">
+          <a href="mailto:robert.j.ullman@gmail.com">robert.j.ullman@gmail.com</a>
+          <button type="button" id="clipboard" aria-label="Copy email address" hidden>
+            <svg aria-hidden="true"><use href="#copy"/></svg>
+            <span role="status" aria-live="polite"></span>
+          </button>
         </div>
-      </div>
-    </div>
-  </header>
-
-
-    
-  <div class="container" role="main">
-    <div class="row">
-      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
-        <p>I&rsquo;m <strong>Bobby Ullman</strong>. I have a variety of interests including:</p>
-
-<ul>
-<li><b>software</b> – deploying solutions to problems at scale (see my <a href="http://bobbyullman.com/files/resume20.pdf">resume</a>)</li>
-<li><b>math</b> – in particular algebra and combinatorics</li>
-<li><b>optimization</b> – generally speaking as well as software performance optimization</li>
-<li><b>hiking</b> – enjoyed The Narrows and Mt. Whitney</li>
-<li><b>games</b> – favorites include: 7 Wonders Duel, Wingspan, Campy Creatures</li>
-<li><b>food</b> – I'd recommend the cookbook <a href="https://www.amazon.com/Bowls-Recipes-Inspirations-Healthful-One-Dish/dp/1452156190/ref=asc_df_1452156190/?tag=hyprod-20&linkCode=df0&hvadid=311990507415&hvpos=&hvnetw=g&hvrand=7990433594540294772&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9001999&hvtargid=pla-453215953405&psc=1">Bowls!</a></li>
-</ul>
-
-<p>Check out what I&rsquo;ve worked on:</p>
-
-<iframe src='https://cdn.knightlab.com/libs/timeline3/latest/embed/index.html?source=0AiEbPoskFx2ddGdoY01kVjA1VnBXYjBQWWotclR5VkE&font=Bevan-PotanoSans&maptype=toner&lang=en&start_at_end=true&height=650' width='100%' height='650' frameborder='0'></iframe>
-
-<p>Feel free to contact me at <strong>robert.j.ullman [at] gmail [dot] com</strong>.</p>
-
-        
-      </div>
-    </div>
-  </div>
-
-    <footer>
-  <div class="container">
-    <div class="row">
-      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
-        <ul class="list-inline text-center footer-links">
-          
-              <li>
-                <a href="mailto:robert.j.ullman@gmail.com" title="Email me">
-                  <span class="fa-stack fa-lg">
-                    <i class="fa fa-circle fa-stack-2x"></i>
-                    <i class="fa fa-envelope fa-stack-1x fa-inverse"></i>
-                  </span>
-                </a>
-              </li>
-              <li>
-                <a href="https://github.com/rjullman" title="GitHub">
-                  <span class="fa-stack fa-lg">
-                    <i class="fa fa-circle fa-stack-2x"></i>
-                    <i class="fa fa-github fa-stack-1x fa-inverse"></i>
-                  </span>
-                </a>
-              </li>
-          
-        </ul>
-      </div>
-    </div>
-  </div>
-</footer>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.7.1/katex.min.js" integrity="sha384-/y1Nn9+QQAipbNQWU65krzJralCnuOasHncUFXGkdwntGeSvQicrYkiUBwsgUqc1" crossorigin="anonymous"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.7.1/contrib/auto-render.min.js" integrity="sha384-dq1/gEHSxPZQ7DdrM82ID4YVol9BYyU7GbWlIwnwyPzotpoc57wDw/guX8EaYGPx" crossorigin="anonymous"></script>
-<script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha256-ZosEbRLbNQzLpnKIkEdrPv7lOy9C27hHQ+Xp8a4MxAQ=" crossorigin="anonymous"></script>
-<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script>
-<script src="http://bobbyullman.com/js/main.js"></script>
-<script src="http://bobbyullman.com/js/highlight.min.js"></script>
-<script> hljs.initHighlightingOnLoad(); </script>
-<script> renderMathInElement(document.body); </script>
-
-
-
-
-
-
-
-  </body>
+        <a href="https://www.linkedin.com/in/bobby-ullman-24466987/">LinkedIn<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a href="https://github.com/rjullman">GitHub<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </nav>
+    </header>
+  </main>
+  <aside id="voice" popover aria-labelledby="voice-title">
+    <h2 id="voice-title">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 10v4M6 6v12M10 2v20M14 8v8M18 5v14M22 10v4"/></svg>
+      Voice at OpenAI
+    </h2>
+    <button class="dismiss" popovertarget="voice" popovertargetaction="hide" aria-label="Close OpenAI note"><svg aria-hidden="true"><use href="#close"/></svg></button>
+    <p>I was especially excited to help bring GPT‑Live into production.</p>
+    <p>These models are full-duplex, meaning they can listen while they talk. They’re better at handling interruptions, giving you time to think, and keeping up with a quick back-and-forth.</p>
+    <a href="https://openai.com/index/introducing-gpt-live/">Introducing GPT‑Live<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </aside>
+  <aside id="voicery" popover aria-labelledby="voicery-title">
+    <h2 id="voicery-title">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3zM16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg>
+      Neural Text-to-Speech
+    </h2>
+    <button class="dismiss" popovertarget="voicery" popovertargetaction="hide" aria-label="Close neural text-to-speech note"><svg aria-hidden="true"><use href="#close"/></svg></button>
+    <p>My friend Andrew and I started Voicery in 2017. We were one of the early teams building custom neural text-to-speech engines for businesses.</p>
+    <p>At the time, state-of-the-art systems used several neural networks working together. These days, a single large language model trained for speech can do a much better job.</p>
+  </aside>
+  <aside id="apple" popover aria-labelledby="apple-title">
+    <h2 id="apple-title">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8V5a2 2 0 0 1 2-2h3m8 0h3a2 2 0 0 1 2 2v3m0 8v3a2 2 0 0 1-2 2h-3m-8 0H5a2 2 0 0 1-2-2v-3"/><circle cx="12" cy="12" r="4"/></svg>
+      Computer Vision
+    </h2>
+    <button class="dismiss" popovertarget="apple" popovertargetaction="hide" aria-label="Close Apple note"><svg aria-hidden="true"><use href="#close"/></svg></button>
+    <p>I worked in Apple’s Special Projects Group (SPG). One of the challenges in training computer vision models is getting enough of the right examples. I helped redesign the systems we used to collect that data.</p>
+  </aside>
+  <aside id="nature" popover aria-labelledby="nature-title">
+    <h2 id="nature-title">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 20 8-15 5 9 3-5 5 11H2Zm5-9 3 2 3-2"/><circle cx="18" cy="4.5" r="1.9"/></svg>
+      Camping &amp; Hiking
+    </h2>
+    <button class="dismiss" popovertarget="nature" popovertargetaction="hide" aria-label="Close camping and hiking note"><svg aria-hidden="true"><use href="#close"/></svg></button>
+    <p>Growing up, I spent summers camping with my family in national parks. I have especially fond memories of exploring Wind Cave in South Dakota and Ape Cave in Washington, as well as hiking Walter’s Wiggles on the way to Angels Landing and wading through the Narrows in Zion.</p>
+    <p>I still love camping, and one of my favorite trips as an adult was taking the backcountry route up Mount Whitney.</p>
+  </aside>
+  <aside id="games" popover aria-labelledby="games-title">
+    <h2 id="games-title">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><g transform="rotate(-12 12 12)"><rect x="3" y="3" width="18" height="18" rx="4"/><path stroke-width="3.2" d="M8 8h0M12 12h0M16 16h0"/></g></svg>
+      Top Picks
+    </h2>
+    <button class="dismiss" popovertarget="games" popovertargetaction="hide" aria-label="Close board games note"><svg aria-hidden="true"><use href="#close"/></svg></button>
+    <dl class="picks">
+      <div><dt>Larger groups</dt><dd>7 Wonders</dd></div>
+      <div><dt>Two players</dt><dd>7 Wonders Duel</dd></div>
+      <div><dt>New players</dt><dd>Kingdomino</dd></div>
+      <div><dt>Deep strategy</dt><dd>Ark Nova</dd></div>
+    </dl>
+  </aside>
+  <aside id="pogo" popover aria-labelledby="pogo-title">
+    <h2 id="pogo-title">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><g transform="rotate(18 12 12)"><path d="M6 3h12m-6 0v5m-2 0h4v9h-4zM5 17h14m-7 0v5m-1 0h2M10 11l4 1m-4 2 4 1"/></g></svg>
+      A Niche Hobby
+    </h2>
+    <button class="dismiss" popovertarget="pogo" popovertargetaction="hide" aria-label="Close pogo stick note"><svg aria-hidden="true"><use href="#close"/></svg></button>
+    <p>I spent a lot of time on a pogo stick as a kid. Occasionally I’d practice catching a Frisbee or shooting baskets on it, just in case either one ever made it onto ESPN.</p>
+    <p>I should probably dig up a photo.</p>
+  </aside>
+  <script src="copy.js"></script>
+  <script src="notes.js"></script>
+</body>
 </html>
-
